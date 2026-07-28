@@ -2,10 +2,6 @@
 
 Una API RESTful construida con **FastAPI** y potenciada por **Azure OpenAI** que actúa como un sistema de triaje inteligente para Service Desk. Recibe descripciones de problemas de usuarios en lenguaje natural y devuelve un JSON estrictamente estructurado con la clasificación, prioridad y asignación correcta del ticket.
 
-## 📸 Demostración (Swagger UI)
-
-*(Aquí puedes ver la interfaz interactiva de la API recibiendo un ticket de urgencia).*
-[INSERTA TU IMAGEN DE SWAGGER AQUÍ]
 
 ## 🛠️ Tecnologías y Herramientas
 
