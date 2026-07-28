@@ -33,4 +33,5 @@ El proyecto está diseñado bajo los principios de separación de responsabilida
 
 **Ejemplo de Respuesta JSON:**
 
-[INSERTA TU IMAGEN DEL JSON 200 OK AQUÍ]
+<img width="938" height="888" alt="Captura de pantalla 2026-07-27 183423" src="https://github.com/user-attachments/assets/26c2667f-f533-406e-9200-1fa1c1ccf7b3" />
+<img width="895" height="915" alt="Captura de pantalla 2026-07-27 183351" src="https://github.com/user-attachments/assets/b24129ea-512b-4fe2-85b1-bfbd14d15ad0" />
